@@ -1,0 +1,5 @@
+{
+  "max_attempts": 1,
+  "max_diff_lines": 10,
+  "logging": true
+}
